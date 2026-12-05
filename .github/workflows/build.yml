@@ -1,5 +1,10 @@
 name: Build Java
 
+on:
+  push:
+  workflow_dispatch:
+
+
 jobs:
   build-aplicacao:
     runs-on: ubuntu-latest
